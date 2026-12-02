@@ -1,0 +1,9 @@
+# Untracked folder
+data/
+runs/
+wandb/
+*.pt
+
+#temp folders
+tmp/
+temp/
