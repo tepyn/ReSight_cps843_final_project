@@ -1,5 +1,5 @@
 # ReSight
-Detecting HDPE, PET plastic bottle and paper waste in varied physical state using public.
+Detecting HDPE, PET plastic bottle and paper waste in varied physical state.
 <!--todo: summary of result/finding -->
 **Report**: `report/` (IEEE format) &nbsp;|&nbsp; **Team:** R.Narin, I.Zheng
 ## Key results
@@ -8,13 +8,19 @@ Full tables: `results/tables/` &nbsp;|&nbsp; Figures: `results/figures/`
 
 ## Repository structure
 ```
-configs/    protocol.yaml (shared settings) + per-model experiment overrides
-data/   dataset.yaml, source.yaml, README (dataset not committed)
-scripts/    download_data.py, download_weights.py, check_leakage.py, run_ablations.sh
-tesets/ unit tests (no GPU needed)
-runs/   training output
-results tables/ and figures/used in the report
-report  IEEE LaTeX source
+ReSight_cps843_final_project/
+|──  configs/   
+#protocol.yaml (shared settings) + per-model experiment overrides
+|── data/       #dataset.yaml, source.yaml, README (dataset not committed)
+|── scripts/    #download_data.py, download_weights.py, check_leakage.py, run_ablations.sh
+|── tests/      #unit tests (no GPU needed)
+|── runs/       #training output
+|── results     #tables/ and figures/used in the report
+|── report      #IEEE LaTeX source
+| .gitignore    # Git Ignore
+| Makefile
+| README.md
+| requirements.txt
 ```
 ## Setup
 Requirements: Python 3.10+, and a CUDA GPU for full training (CPU works for smoke test).
@@ -34,7 +40,7 @@ See [`data/README.md`](data/README.md) for source, license, classes, and known i
 make data   # download (per data/source.yaml) + near-duplicate leakage check
 ```
 
-## Reproducing the results`
+## Reproducing the results
 **Quick check**: confirms pipeline runs on machine (needs internet the first time, to fetch the pretrained checkpoint). Outputs go to `runs/smoke/`, which is gitignored and ignored by `make aggregate`. 
 ```bash
 make smoke  # YOLO, 1 epoch on ~2% of training data
