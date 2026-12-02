@@ -1,0 +1,13 @@
+# BOTH models train under the exact same settings
+# unless an experiment config overrides the key (override
+# is documented in the report)
+# starting values (can be changed later during fine tuning)
+data: data/dataset.yaml
+seed: 42
+imgsz: 640
+epochs: 100
+batch: 16
+patience: 20          # early-stopping patience (epochs)
+deterministic: true   # best-effort; GPU kernels can still introduce tiny run-to-run variance
+workers: 8
+project: runs
