@@ -11,8 +11,10 @@ Full tables: `results/tables/` &nbsp;|&nbsp; Figures: `results/figures/`
 ReSight_cps843_final_project/
 |──  configs/   
 #protocol.yaml (shared settings) + per-model experiment overrides
-|── data/       #data.yaml, source.yaml, README (dataset not committed)
-|── scripts/    #download_data.py, download_weights.py, check_leakage.py, run_ablations.sh
+|── data/
+    |── images/{train, val, test}/     
+    |── labels/{train, val, test}/
+|── scripts/    #download_data.py, download_weights.py, check_dataset.py, check_leakage.py, run_ablations.sh
 |── tests/      #unit tests (no GPU needed)
 |── runs/       #training output
 |── results     #tables/ and figures/used in the report
@@ -37,7 +39,7 @@ make test   # unit tests no GPU or dataset needed
 ## Data
 See [`data/README.md`](data/README.md) for source, license, classes, and known issues.
 ```bash
-make data   # download (per data/source.yaml) + near-duplicate leakage check
+make data   # download (per data/dataset.yaml) + near-duplicate leakage check
 ```
 
 ## Reproducing the results

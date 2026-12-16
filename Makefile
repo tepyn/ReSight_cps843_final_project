@@ -24,6 +24,7 @@ setup:
 	pip install -r requirements.txt
 data: 
 	$(PY) scripts/download_data.py
+	$(PY) scripts/check_dataset.py
 	$(PY) scripts/check_leakage.py
 weights:
 	$(PY) scripts/download_weights.py
@@ -54,3 +55,4 @@ errors-rtdetr:
 
 freeze:
 	pip freeze > requirements.lock.txt
+
