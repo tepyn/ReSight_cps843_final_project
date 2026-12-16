@@ -1,0 +1,5 @@
+# Where scripts/download_data.py fetches the dataset from. TODO: fill in.
+# Use a direct download link to a .zip (e.g. a Roboflow export link).
+url: ""
+sha256: ""            # recommended: pins the exact dataset version
+extract_to: data/dataset
