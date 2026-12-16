@@ -1,0 +1,9 @@
+# Trained checkpoints hosted on a GitHub Release (not committed to git).
+# After uploading, fill in url + sha256 (sha256sum <file>).
+weights:
+  - name: yolo_baseline_s42_best.pt
+    url: ""
+    sha256: ""
+  - name: rtdetr_baseline_s42_best.pt
+    url: ""
+    sha256: ""
