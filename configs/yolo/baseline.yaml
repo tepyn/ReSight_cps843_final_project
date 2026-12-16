@@ -1,0 +1,3 @@
+# YOLO baseline. Only list keys that differ from configs/protocol.yaml.
+exp_name: baseline
+weights: yolo11s.pt   # pretrained COCO checkpoint; auto-downloaded by Ultralytics

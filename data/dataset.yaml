@@ -1,0 +1,7 @@
+path: C:/Users/isaac/OneDrive/Documents/Visual Studio Workspace/CPS843/ReSight/datasets/combined
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names: ['HDPE', 'PET', 'CARDBOARD', 'PAPER']

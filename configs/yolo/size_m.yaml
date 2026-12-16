@@ -1,0 +1,3 @@
+# Larger YOLO variant (model-size comparison).
+exp_name: size_m
+weights: yolo11m.pt

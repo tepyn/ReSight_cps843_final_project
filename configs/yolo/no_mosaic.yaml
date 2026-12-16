@@ -1,0 +1,4 @@
+# Ablation: disable mosaic augmentation.
+exp_name: no_mosaic
+weights: yolo11s.pt
+mosaic: 0.0
