@@ -1,0 +1,6 @@
+# Ablation: disable HSV colour augmentation.
+exp_name: no_color_aug
+weights: rtdetr-l.pt
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.0

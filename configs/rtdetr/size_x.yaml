@@ -1,0 +1,3 @@
+# Larger RT-DETR variant (model-size comparison). Needs substantially more GPU memory.
+exp_name: size_x
+weights: rtdetr-x.pt
