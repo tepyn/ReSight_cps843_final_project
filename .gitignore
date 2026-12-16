@@ -2,6 +2,11 @@
 data/dataset/
 data/.resolved_dataset.yaml
 data/_dataset_download.zip
+datasets/original/
+datasets/processed/
+datasets/combined/images/
+datasets/combined/labels/
+datasets/*.zip
 runs/
 runs_smoke/
 wandb/
@@ -14,6 +19,7 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+.vscode/
 
 # env
 .env
