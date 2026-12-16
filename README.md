@@ -11,7 +11,7 @@ Full tables: `results/tables/` &nbsp;|&nbsp; Figures: `results/figures/`
 ReSight_cps843_final_project/
 |──  configs/   
 #protocol.yaml (shared settings) + per-model experiment overrides
-|── data/       #dataset.yaml, source.yaml, README (dataset not committed)
+|── data/       #data.yaml, source.yaml, README (dataset not committed)
 |── scripts/    #download_data.py, download_weights.py, check_leakage.py, run_ablations.sh
 |── tests/      #unit tests (no GPU needed)
 |── runs/       #training output
