@@ -1,6 +1,5 @@
 # data and generated artifacts
-data/images
-data/labels/
+data/dataset
 data/.resolved_dataset.yaml
 data/_dataset_download.zip
 runs/
