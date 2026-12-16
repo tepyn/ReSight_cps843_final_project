@@ -40,7 +40,7 @@ def safe_extract(zip_path: Path, dest: Path) -> None:
 
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
-    p.add_argument("--source", default="data/source.yaml")
+    p.add_argument("--source", default="data/source.yaml") 
     p.add_argument("--force", action="store_true")
     args = p.parse_args(argv)
 
